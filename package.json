@@ -1,0 +1,31 @@
+{
+	"name": "puppeteer",
+	"version": "0.0.1",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start": "ts-node --esm src/index.ts",
+		"test:e2e": "jest --config jest.config.ts"
+	},
+	"keywords": [],
+	"author": "Brandon Argel Verdeja Domínguez <BrandArgel@gmail.com> (https://brandonargel.com/)",
+	"license": "MIT",
+	"type": "module",
+	"dependencies": {
+		"puppeteer": "^21.6.1"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.28.5",
+		"@babel/preset-env": "^7.28.5",
+		"@babel/preset-typescript": "^7.28.5",
+		"@types/jest": "^30.0.0",
+		"@types/node": "^24.10.2",
+		"@types/puppeteer": "^7.0.4",
+		"babel-jest": "^30.2.0",
+		"jest": "^30.2.0",
+		"prettier": "^3.7.4",
+		"ts-jest": "^29.4.6",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}
